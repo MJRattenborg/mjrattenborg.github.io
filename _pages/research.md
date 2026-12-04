@@ -13,11 +13,9 @@ author_profile: true
 [Robert Mahlstedt](http://www.robertmahlstedt.com/), [Alexander Sebald](https://sites.google.com/view/alexandersebald/main), [Sonja Settele](https://sites.google.com/prod/view/sonjasettele/startseite) and [Johannes Wohlfart](https://sites.google.com/site/johanneswohlfartecon/home))  <br/> 
 November 2026, Reject and Resubmit at the **American Economic Review** <br/> <br/> 
 [PDF](/files/Wage%20expectations%20and%20job%20search_Nov2026.pdf)
- <br/> <br/> 
 [**ECONtribute Discussion Paper**](https://www.econtribute.de/RePEc/ajk/ajkdps/ECONtribute_386_2026.pdf)
 [**CESifo Working Paper**](https://www.ifo.de/DocDL/cesifo1_wp12420.pdf)
 <details>
-<summary>Click to view abstract</summary> 
 In a field experiment with 9,000 Danish unemployed job seekers, we study how wage expectations causally affect job search and re-employment. We exogenously vary expectations by informing a random half of respondents about re-employment wages of comparable past workers. The induced belief revisions shift behavior asymmetrically. Consistent with downward rigidity, positive updates strongly increase selectivity over wages and location, whereas negative updates only moderately lower reservation wages. Job seekers compensate for negative updates with higher search effort. Both types of updates raise re-employment in administrative data; for positive updates, this seems to reflect the greater effectiveness of local search. <br/>
 </details> 
 
